@@ -1,0 +1,20 @@
+{
+  "name": "openfeature_hooks_opentelemetry",
+  "package": "openfeature-hooks-opentelemetry",
+  "version": "1.0.0",
+  "title": "مكتبة openfeature_hooks_opentelemetry — مكتبة openfeature للغة APL للغة APL",
+  "description": "مكتبة openfeature للغة APL. كلمات عربية للغة APL تلف حزمة openfeature.",
+  "entry": "openfeature_hooks_opentelemetry_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "openfeature-hooks-opentelemetry"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "openfeature_hooks_opentelemetry"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-openfeature_hooks_opentelemetry"
+}
