@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة openfeature_hooks_opentelemetry للغة APL
 
 مكتبة openfeature للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `openfeature`.
